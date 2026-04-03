@@ -1,5 +1,3 @@
-#!/usr/bin/env node
-
 import { Command } from "commander";
 import { registerConvertCommand } from "./commands/convert.js";
 import { registerImportCommand } from "./commands/import.js";

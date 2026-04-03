@@ -1,20 +1,35 @@
 {
   "name": "harnessbridge",
   "version": "0.1.0",
+  "description": "Portable agent harness configuration. Convert rules, skills, hooks, memory and MCP configs between Claude Code, Cursor, Windsurf, Copilot, OpenCode and Codex CLI.",
   "type": "module",
   "bin": {
-    "hb": "./dist/index.js",
-    "harnessbridge": "./dist/index.js"
+    "hb": "dist/index.js",
+    "harnessbridge": "dist/index.js"
   },
+  "files": [
+    "dist"
+  ],
   "scripts": {
-    "build": "tsup src/index.ts --format esm --dts",
-    "test": "vitest run"
+    "build": "tsup"
+  },
+  "keywords": [
+    "ai", "agent", "harness", "claude", "cursor", "windsurf",
+    "copilot", "codex", "opencode", "converter", "mcp", "rules", "skills"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yitianlian/harnessbridge.git"
   },
   "dependencies": {
-    "@harnessbridge/schema": "workspace:*",
-    "@harnessbridge/converters": "workspace:*",
     "commander": "^13.0.0",
-    "@clack/prompts": "^0.10.0",
-    "picocolors": "^1.1.0"
+    "picocolors": "^1.1.0",
+    "gray-matter": "^4.0.3",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@harnessbridge/schema": "workspace:*",
+    "@harnessbridge/converters": "workspace:*"
   }
 }
