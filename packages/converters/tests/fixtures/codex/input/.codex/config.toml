@@ -1,0 +1,12 @@
+model = "gpt-5.4"
+instructions = "Always respond in English"
+
+[mcp_servers.filesystem]
+command = "npx"
+args = ["-y", "@modelcontextprotocol/server-filesystem", "/tmp"]
+env = { HOME = "/tmp" }
+
+[mcp_servers.github]
+command = "npx"
+args = ["-y", "@modelcontextprotocol/server-github"]
+env = { GITHUB_TOKEN = "token123" }

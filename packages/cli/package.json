@@ -1,0 +1,20 @@
+{
+  "name": "harnessbridge",
+  "version": "0.1.0",
+  "type": "module",
+  "bin": {
+    "hb": "./dist/index.js",
+    "harnessbridge": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsup src/index.ts --format esm --dts",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@harnessbridge/schema": "workspace:*",
+    "@harnessbridge/converters": "workspace:*",
+    "commander": "^13.0.0",
+    "@clack/prompts": "^0.10.0",
+    "picocolors": "^1.1.0"
+  }
+}

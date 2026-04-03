@@ -1,0 +1,11 @@
+---
+description: TypeScript-specific conventions
+globs: "src/**/*.ts,src/**/*.tsx"
+alwaysApply: false
+---
+
+# TypeScript Rules
+
+- Always use explicit return types on exported functions
+- Prefer interfaces over type aliases for object shapes
+- Use `unknown` instead of `any` for untyped values

@@ -1,0 +1,22 @@
+{
+  "name": "@harnessbridge/converters",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsup src/index.ts --format esm --dts",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@harnessbridge/schema": "workspace:*",
+    "gray-matter": "^4.0.3",
+    "yaml": "^2.7.0"
+  }
+}

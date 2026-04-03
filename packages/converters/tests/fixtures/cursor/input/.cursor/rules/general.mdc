@@ -1,0 +1,14 @@
+---
+description: General project conventions
+alwaysApply: true
+---
+
+# Project Guidelines
+
+This is a TypeScript project using ESM modules.
+
+## Code Style
+
+- Use strict TypeScript with no `any` types
+- Prefer `const` over `let`
+- Use async/await, not callbacks
