@@ -1,3 +1,5 @@
+
+
 <p align="center">
   <a href="https://www.npmjs.com/package/harnessbridge"><img src="https://img.shields.io/npm/v/harnessbridge?color=blue&label=npm" alt="npm" /></a>
   <a href="https://www.npmjs.com/package/harnessbridge"><img src="https://img.shields.io/npm/dm/harnessbridge?color=blue" alt="downloads" /></a>
@@ -223,7 +225,7 @@ codex     yes    yes      -     yes     yes          yes
 | **Claude Code** | `CLAUDE.md`, `.claude/rules/*.md`, `.mcp.json` | Rules (global + scoped), MCP servers |
 | **Cursor** | `.cursor/rules/*.mdc`, `.cursorrules`, `.cursor/mcp.json` | Rules (alwaysApply + glob-scoped), MCP servers |
 | **Windsurf** | `.windsurfrules` | Rules (single file) |
-| **GitHub Copilot** | `.github/copilot-instructions.md`, `.github/instructions/`, `.github/agents/` | Rules, Skills (agents), MCP servers |
+| **GitHub Copilot** | `.github/copilot-instructions.md`, `.github/instructions/`, `.github/agents/`, `.github/copilot-mcp.json` | Rules, Skills (agents), MCP servers |
 | **Codex CLI** | `AGENTS.md`, `.codex/config.toml`, `.codex/skills/*/SKILL.md` | Rules, Skills, MCP servers, Permissions |
 | **OpenCode** | `opencode.md`, `.opencode.json`, `.opencode/commands/*.md` | Rules, Custom commands, MCP servers |
 
